@@ -1,0 +1,26 @@
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+secrets/
+*.local
+*.key
+*.p12
+*.pfx
+
+# Generated output and dependencies
+.pio/
+.venv/
+__pycache__/
+target/
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+
+# Editor and OS metadata
+.idea/
+Thumbs.db
+.DS_Store
